@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AKIRA STUDIO | 專業 3D 列印 x 模型塗裝代工</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap');
+        
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1581092160562-40aa08e78837?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .portfolio-item:hover .overlay {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-zinc-950 text-zinc-100">
+
+    <!-- 導覽列 -->
+    <nav class="fixed w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="text-xl font-extrabold tracking-tighter text-blue-500 italic">AKIRA STUDIO</div>
+                <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest">
+                    <a href="#home" class="hover:text-blue-400 transition">首頁</a>
+                    <a href="#services" class="hover:text-blue-400 transition">服務項目</a>
+                    <a href="#portfolio" class="hover:text-blue-400 transition">作品展示</a>
+                    <a href="#process" class="hover:text-blue-400 transition">代工流程</a>
+                    <a href="#contact" class="hover:text-blue-400 transition">聯繫我</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主視覺區 -->
+    <section id="home" class="hero-gradient h-screen flex items-center justify-center text-center px-4">
+        <div class="max-w-3xl">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 tracking-tight">AKIRA STUDIO<br><span class="text-blue-500">賦予模型靈魂</span></h1>
+            <p class="text-lg md:text-xl text-zinc-400 mb-8 leading-relaxed">我們專注於高精度 3D 列印與極致手工塗裝，將數位圖檔轉化為具備生命力的藝術收藏。</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#portfolio" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-full font-medium transition duration-300">瀏覽作品</a>
+                <a href="#contact" class="border border-white/20 hover:bg-white/10 text-white px-8 py-3 rounded-full font-medium transition duration-300">立即諮詢</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 服務項目 -->
+    <section id="services" class="py-24 bg-zinc-900">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">服務內容</h2>
+                <div class="h-1 w-20 bg-blue-500 mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="glass-card p-8 rounded-2xl border-t-2 border-blue-500/50">
+                    <div class="w-12 h-12 bg-blue-500/20 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-cube text-blue-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">3D 列印服務</h3>
+                    <p class="text-zinc-400 leading-relaxed">提供 8K 高解析光固化列印，完美重現 GK 或微縮模型的細節與紋理。</p>
+                </div>
+                <div class="glass-card p-8 rounded-2xl border-t-2 border-purple-500/50">
+                    <div class="w-12 h-12 bg-purple-500/20 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-paint-brush text-purple-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">精緻塗裝代工</h3>
+                    <p class="text-zinc-400 leading-relaxed">針對不同風格進行陰影噴塗、金屬乾刷或細部手繪，為白模注入鮮明色彩。</p>
+                </div>
+                <div class="glass-card p-8 rounded-2xl border-t-2 border-emerald-500/50">
+                    <div class="w-12 h-12 bg-emerald-500/20 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-screwdriver-wrench text-emerald-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">全套後處理</h3>
+                    <p class="text-zinc-400 leading-relaxed">處理支撐點殘留、無縫銜接補強及各類細節打磨，確保成品結構完美無瑕。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 作品展示 -->
+    <section id="portfolio" class="py-24">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-3xl font-bold mb-2">作品牆</h2>
+                    <p class="text-zinc-400">AKIRA STUDIO 的每一份心血結晶</p>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- 作品 1 -->
+                <div class="portfolio-item relative overflow-hidden rounded-xl aspect-[4/5] bg-zinc-800">
+                    <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Cyberpunk Model" class="object-cover w-full h-full transition duration-500 transform hover:scale-110">
+                    <div class="overlay absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent opacity-0 transition duration-300 flex flex-col justify-end p-6">
+                        <span class="text-blue-400 text-sm font-bold mb-2">代工 / 人像塗裝</span>
+                        <h4 class="text-xl font-bold">未來風格角色</h4>
+                        <p class="text-sm text-zinc-300 mt-2">強調皮膚透亮感與服裝金屬質感。</p>
+                    </div>
+                </div>
+                <!-- 作品 2 -->
+                <div class="portfolio-item relative overflow-hidden rounded-xl aspect-[4/5] bg-zinc-800">
+                    <img src="https://images.unsplash.com/photo-1628155930542-3c7a64e2c833?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Mech Model" class="object-cover w-full h-full transition duration-500 transform hover:scale-110">
+                    <div class="overlay absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent opacity-0 transition duration-300 flex flex-col justify-end p-6">
+                        <span class="text-blue-400 text-sm font-bold mb-2">3D 列印 / 機甲</span>
+                        <h4 class="text-xl font-bold">戰損版機甲</h4>
+                        <p class="text-sm text-zinc-300 mt-2">高精度 FDM 列印，搭配重度鏽蝕舊化效果。</p>
+                    </div>
+                </div>
+                <!-- 作品 3 -->
+                <div class="portfolio-item relative overflow-hidden rounded-xl aspect-[4/5] bg-zinc-800">
+                    <img src="https://images.unsplash.com/photo-1594904351111-a072f80b1a71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Fantasy Model" class="object-cover w-full h-full transition duration-500 transform hover:scale-110">
+                    <div class="overlay absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent opacity-0 transition duration-300 flex flex-col justify-end p-6">
+                        <span class="text-blue-400 text-sm font-bold mb-2">景品 / 改色</span>
+                        <h4 class="text-xl font-bold">奇幻生物地台</h4>
+                        <p class="text-sm text-zinc-300 mt-2">微縮模型細節手繪，場景氛圍強化。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 代工流程 -->
+    <section id="process" class="py-24 bg-zinc-900">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">代工流程</h2>
+                <p class="text-zinc-400">標準化作業，確保每一件委託都完美交付</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative">
+                <div class="text-center group">
+                    <div class="w-16 h-16 bg-zinc-800 group-hover:bg-blue-600 border border-white/10 rounded-2xl flex items-center justify-center mx-auto mb-6 transition duration-300">
+                        <i class="fa-solid fa-comments text-xl"></i>
+                    </div>
+                    <h4 class="font-bold mb-2">1. 需求諮詢</h4>
+                    <p class="text-sm text-zinc-400 px-4">討論風格、細節與預算，確認後進行排單。</p>
+                </div>
+                <div class="text-center group">
+                    <div class="w-16 h-16 bg-zinc-800 group-hover:bg-blue-600 border border-white/10 rounded-2xl flex items-center justify-center mx-auto mb-6 transition duration-300">
+                        <i class="fa-solid fa-receipt text-xl"></i>
+                    </div>
+                    <h4 class="font-bold mb-2">2. 正式報價</h4>
+                    <p class="text-sm text-zinc-400 px-4">確認細節後提供正式報價單與預定工期。</p>
+                </div>
+                <div class="text-center group">
+                    <div class="w-16 h-16 bg-zinc-800 group-hover:bg-blue-600 border border-white/10 rounded-2xl flex items-center justify-center mx-auto mb-6 transition duration-300">
+                        <i class="fa-solid fa-hourglass-half text-xl"></i>
+                    </div>
+                    <h4 class="font-bold mb-2">3. 製作階段</h4>
+                    <p class="text-sm text-zinc-400 px-4">製作過程中定期回傳進度照片供確認。</p>
+                </div>
+                <div class="text-center group">
+                    <div class="w-16 h-16 bg-zinc-800 group-hover:bg-blue-600 border border-white/10 rounded-2xl flex items-center justify-center mx-auto mb-6 transition duration-300">
+                        <i class="fa-solid fa-truck-fast text-xl"></i>
+                    </div>
+                    <h4 class="font-bold mb-2">4. 驗收寄送</h4>
+                    <p class="text-sm text-zinc-400 px-4">最終拍照驗收，並進行多層防撞安全包裝。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 聯絡與表單 -->
+    <section id="contact" class="py-24 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-4xl font-extrabold mb-6 italic text-blue-500">AKIRA STUDIO</h2>
+                    <h3 class="text-2xl font-bold mb-4">預約您的模型大作</h3>
+                    <p class="text-zinc-400 mb-8 leading-relaxed">我們致力於為收藏家提供最高品質的模型代工服務。無論是列印還是上色，AKIRA STUDIO 都會以對待藝術品的態度來對待您的每一份委託。</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center border border-white/10"><i class="fa-solid fa-envelope text-blue-500"></i></div>
+                            <span class="text-zinc-300">akira.studio@example.com</span>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center border border-white/10"><i class="fa-brands fa-instagram text-pink-500"></i></div>
+                            <span class="text-zinc-300">@akira_studio_official</span>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-10 h-10 bg-white/5 rounded-full flex items-center justify-center border border-white/10"><i class="fa-brands fa-facebook text-blue-400"></i></div>
+                            <span class="text-zinc-300">AKIRA STUDIO 模型代工</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="glass-card p-8 rounded-2xl shadow-2xl">
+                    <form id="quoteForm" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium mb-2">您的稱呼</label>
+                                <input type="text" required class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-blue-500 transition" placeholder="王先生/小姐">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium mb-2">聯絡方式 (Email/LINE)</label>
+                                <input type="text" required class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-blue-500 transition" placeholder="方便聯繫的管道">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">需求類型</label>
+                            <select class="w-full bg-zinc-800 border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-blue-500">
+                                <option>完整服務 (3D 列印 + 塗裝)</option>
+                                <option>純塗裝代工 (GK/組裝模型)</option>
+                                <option>純 3D 列印需求</option>
+                                <option>後處理/修補諮詢</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">委託內容說明</label>
+                            <textarea rows="4" required class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-blue-500 transition" placeholder="請填寫模型名稱、比例、想達成的效果..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-lg shadow-lg shadow-blue-500/20 transition duration-300">提交詢價申請</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="py-12 border-t border-white/10 text-center">
+        <div class="text-xl font-bold mb-4 italic text-zinc-500 uppercase tracking-widest">AKIRA STUDIO</div>
+        <p class="text-zinc-600 text-xs">© 2026 AKIRA STUDIO. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // 表單提交互動
+        document.getElementById('quoteForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = this.querySelector('button');
+            const originalText = btn.innerText;
+            
+            btn.disabled = true;
+            btn.innerText = '處理中...';
+            
+            setTimeout(() => {
+                const message = document.createElement('div');
+                message.className = 'fixed top-20 right-8 bg-blue-600 text-white px-8 py-4 rounded-xl shadow-2xl z-[100] border border-blue-400 flex items-center';
+                message.innerHTML = '<i class="fa-solid fa-paper-plane mr-3"></i> 詢價申請已送出！AKIRA STUDIO 將盡快聯繫您。';
+                document.body.appendChild(message);
+                
+                btn.disabled = false;
+                btn.innerText = originalText;
+                this.reset();
+
+                setTimeout(() => {
+                    message.style.transition = 'opacity 0.5s';
+                    message.style.opacity = '0';
+                    setTimeout(() => message.remove(), 500);
+                }, 4000);
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
